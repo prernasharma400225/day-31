@@ -1,0 +1,13 @@
+node_modules/
+.env
+dist/
+build/
+.vscode/
+*.log
+*.map
+*.exe
+*.dll
+*.png
+*.jpg
+*.jpeg
+*.svg
